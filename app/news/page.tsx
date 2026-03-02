@@ -47,43 +47,48 @@ const news = [
   },
 ];
 
-const tagColors: Record<string, string> = {
-  Product: "bg-blue-100 text-blue-700",
-  Partnership: "bg-purple-100 text-purple-700",
-  Company: "bg-green-100 text-green-700",
+const tagStyles: Record<string, string> = {
+  Product:     "bg-indigo-100 text-indigo-700",
+  Partnership: "bg-violet-100 text-violet-700",
+  Company:     "bg-emerald-100 text-emerald-700",
   Engineering: "bg-orange-100 text-orange-700",
-  Community: "bg-pink-100 text-pink-700",
+  Community:   "bg-sky-100 text-sky-700",
 };
 
 export default function NewsPage() {
   return (
     <main className="mx-auto max-w-5xl px-6 py-16">
-      <h1 className="mb-2 text-4xl font-bold text-gray-900">News</h1>
-      <p className="mb-12 text-lg text-gray-500">
-        The latest updates from CDF.
-      </p>
 
+      {/* Header */}
+      <div className="mb-12">
+        <span className="inline-block rounded-full bg-indigo-100 px-4 py-1 text-sm font-medium text-indigo-600">
+          Latest Updates
+        </span>
+        <h1 className="mt-3 text-4xl font-bold text-slate-900">News</h1>
+        <p className="mt-2 text-lg text-slate-500">The latest updates from CDF.</p>
+      </div>
+
+      {/* Cards */}
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {news.map(({ date, tag, title, excerpt }) => (
           <article
             key={title}
-            className="flex flex-col rounded-2xl border border-gray-200 p-6 transition-shadow hover:shadow-md"
+            className="flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-shadow hover:shadow-md"
           >
             <div className="mb-4 flex items-center justify-between">
               <span
-                className={`rounded-full px-3 py-1 text-xs font-medium ${tagColors[tag] ?? "bg-gray-100 text-gray-600"}`}
+                className={`rounded-full px-3 py-1 text-xs font-semibold ${tagStyles[tag] ?? "bg-slate-100 text-slate-600"}`}
               >
                 {tag}
               </span>
-              <span className="text-xs text-gray-400">{date}</span>
+              <span className="text-xs text-slate-400">{date}</span>
             </div>
-            <h2 className="mb-2 text-base font-semibold text-gray-900">
-              {title}
-            </h2>
-            <p className="text-sm leading-relaxed text-gray-500">{excerpt}</p>
+            <h2 className="mb-2 text-base font-semibold text-slate-800">{title}</h2>
+            <p className="text-sm leading-relaxed text-slate-500">{excerpt}</p>
           </article>
         ))}
       </div>
+
     </main>
   );
 }
