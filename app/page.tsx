@@ -1,3 +1,7 @@
+export const metadata = {
+  title: "HomePage",
+};
+
 export default function Home() {
   return (
     <main className="flex min-h-[calc(100vh-65px)] items-center justify-center px-6">

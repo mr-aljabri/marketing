@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "About Us | CDF",
+  title: "About CDF",
 };
 
 const stats = [
