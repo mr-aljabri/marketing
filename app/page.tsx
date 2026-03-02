@@ -17,12 +17,14 @@ export default function Home() {
         </p>
         <div className="mt-10 flex flex-wrap justify-center gap-4">
           <a
+            id="btn-learn-about-us"
             href="/about"
             className="rounded-xl bg-indigo-600 px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 transition-colors"
           >
             Learn about us
           </a>
           <a
+            id="btn-read-the-news"
             href="/news"
             className="rounded-xl border border-slate-200 bg-white px-6 py-3 text-sm font-semibold text-slate-700 shadow-sm hover:bg-slate-50 transition-colors"
           >
