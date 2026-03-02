@@ -8,6 +8,11 @@ export default function ContactPage() {
 
   function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: "form_success",
+      form_name: "contact",
+    });
     setSent(true);
   }
 
