@@ -13,7 +13,7 @@ export default function Home() {
           Google Analytics Demo
         </h1>
         <p className="mt-6 max-w-xl mx-auto text-lg text-slate-500">
-          Explore how CDF turns raw data into clear, actionable insights for your team.
+          Explore how to turn raw data into clear, actionable insights for your team.
         </p>
         <div className="mt-10 flex flex-wrap justify-center gap-4">
           <a
