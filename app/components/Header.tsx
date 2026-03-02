@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 const navLinks = [
   { href: "/about", label: "About Us" },
   { href: "/news", label: "News" },
+  { href: "/contact", label: "Contact Us" },
 ];
 
 export default function Header() {
