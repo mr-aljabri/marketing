@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "HomePage",
+  title: "Google Analytics Demo",
 };
 
 export default function Home() {
