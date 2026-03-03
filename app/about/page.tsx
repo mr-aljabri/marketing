@@ -9,9 +9,9 @@ const stats = [
 ];
 
 const team = [
-  { name: "Sarah Johnson", role: "Chief Executive Officer" },
-  { name: "Mark Lee", role: "Head of Analytics" },
-  { name: "Priya Nair", role: "Lead Engineer" },
+  { name: "Abdulrahman Aljabri", role: "Chief Executive Officer" },
+  { name: "Rakan Aljabri", role: "Head of Analytics" },
+  { name: "Lama Aljabri", role: "Lead Engineer" },
 ];
 
 const avatarColors = [
@@ -31,7 +31,7 @@ export default function AboutPage() {
         </span>
         <h1 className="mt-3 text-4xl font-bold text-slate-900">About Us</h1>
         <p className="mt-4 max-w-2xl text-lg text-slate-600">
-          CDF is dedicated to making data-driven decisions accessible to every
+          Google Analytics Demo is dedicated to making data-driven decisions accessible to every
           organization. We build tools that turn raw analytics into clear,
           actionable insights.
         </p>

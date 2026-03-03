@@ -31,8 +31,8 @@ describe("About Page (/about)", () => {
     cy.get("h1").should("contain.text", "About Us");
   });
 
-  it("shows the hero description mentioning CDF", () => {
-    cy.contains("CDF is dedicated to making data-driven decisions accessible").should("be.visible");
+  it("shows the hero description mentioning Google Analytics Demo", () => {
+    cy.contains("Google Analytics Demo is dedicated to making data-driven decisions accessible").should("be.visible");
   });
 
   // ── Stats Section ─────────────────────────────────────────────────────────
@@ -63,27 +63,27 @@ describe("About Page (/about)", () => {
     cy.get("h2").should("contain.text", "Our Team");
   });
 
-  it("shows Sarah Johnson's card with her role", () => {
-    cy.contains("Sarah Johnson").should("be.visible");
+  it("shows Abdulrahman Aljabri's card with his role", () => {
+    cy.contains("Abdulrahman Aljabri").should("be.visible");
     cy.contains("Chief Executive Officer").should("be.visible");
   });
 
-  it("shows Mark Lee's card with his role", () => {
-    cy.contains("Mark Lee").should("be.visible");
+  it("shows Rakan Aljabri's card with his role", () => {
+    cy.contains("Rakan Aljabri").should("be.visible");
     cy.contains("Head of Analytics").should("be.visible");
   });
 
-  it("shows Priya Nair's card with her role", () => {
-    cy.contains("Priya Nair").should("be.visible");
+  it("shows Lama Aljabri's card with her role", () => {
+    cy.contains("Lama Aljabri").should("be.visible");
     cy.contains("Lead Engineer").should("be.visible");
   });
 
   it("each team card shows the first letter of the member's name as avatar", () => {
-    cy.contains("Sarah Johnson")
+    cy.contains("Abdulrahman Aljabri")
       .closest("div")
       .parent()
       .within(() => {
-        cy.contains("S").should("be.visible");
+        cy.contains("A").should("be.visible");
       });
   });
 
